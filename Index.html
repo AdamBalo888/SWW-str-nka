@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <!-- Nastavenie kódovania, aby nám fungovala slovenská diakritika (mäkčene, džne) -->
+    <meta charset="UTF-8">
+    
+    <!-- Vlastný názov stránky, ktorý sa ukazuje hore v karte prehliadača -->
+    <title>Môj koníček - Automobily | Adam Baľo</title>
+    
+    <!-- Tu začínajú CSS štýly (vzhľad webu), ktoré sú priamo v súbore -->
+    <style>
+        /* Základné nastavenie pre celú stránku */
+        body {
+            font-family: Arial, sans-serif; /* Aký font (písmo) sa má použiť */
+            line-height: 1.6;               /* Medzera medzi riadkami textu, aby sa to dobre čítalo */
+            margin: 20px;                   /* Okraje okolo celej stránky */
+            background-color: #f4f4f4;      /* Svetlosivá farba pozadia webu */
+            color: #333;                    /* Farba textu (tmavosivá, nie úplne čierna) */
+            scroll-behavior: smooth;        /* Zabezpečí, že kliknutie na menu zroluje stránku plynulo */
+        }
+
+        /* Úprava obrázkov, aby neboli obrovské */
+        img {
+            max-width: 300px; /* Obrázok bude mať maximálnu šírku 300 pixelov */
+            height: auto;     /* Výška sa prispôsobí sama, aby sa obrázok nenaťahoval */
+            border: 2px solid #ccc; /* Tenký sivý rámček okolo fotky */
+            margin: 10px;     /* Medzera okolo obrázka */
+            border-radius: 5px; /* Mierne zaoblené rohy fotky */
+        }
+
+        /* Navigačné menu (prilepené navrchu, aby bolo stále viditeľné) */
+        nav {
+            background-color: #333; /* Tmavé pozadie menu */
+            padding: 10px;          /* Vnútorný odkaz */
+            position: sticky;       /* Prilepí menu k vrchu obrazovky pri rolovaní */
+            top: 0;                 /* Pri samom vrchu */
+            z-index: 1000;          /* Aby bolo menu vždy nad ostatným obsahom */
+        }
+
+        /* Odkazy v menu */
+        nav a {
+            color: white;           /* Biela farba textu v menu */
+            text-decoration: none;  /* Odstráni podčiarknutie z odkazov */
+            padding: 5px 10px;      /* Priestor okolo textu odkazu */
+        }
+
+        /* Efekt, keď prejdeš myšou po menu */
+        nav a:hover {
+            background-color: #555; /* Zmení pozadie na bledšiu sivú */
+            border-radius: 3px;     /* Jemne zaoblené rohy pri prejdení myšou */
+        }
+
+        /* Oddelenie jednotlivých sekcií čiarou */
+        section {
+            padding: 30px 0;          /* Priestor hore a dole pre sekciu */
+            border-bottom: 2px solid #ddd; /* Čiara oddeľujúca sekcie */
+        }
+
+        /* Vzhľad tabuľky pre cenník */
+        table {
+            width: 80%;             /* Tabuľka zaberie 80% šírky stránky */
+            border-collapse: collapse; /* Spojí dvojité čiary do jednej */
+            margin: 20px 0;         /* Medzera okolo tabuľky */
+        }
+
+        /* Ohraničenie buniek tabuľky */
+        table th, table td {
+            border: 1px solid #bbb; /* Tenká čiara okolo buniek */
+            padding: 10px;          /* Vnútorný odkaz v bunkách */
+            text-align: left;       /* Text zarovnaný vľavo */
+        }
+
+        /* Farebná hlavička tabuľky (požiadavka zo zadania) */
+        table th {
+            background-color: #2c3e50; /* Tmavomodrá/sivá farba hlavičky */
+            color: white;              /* Biely text v hlavičke */
+        }
+
+        /* Pruhované riadky tabuľky - párne riadky budú inej farby (požiadavka zo zadania) */
+        table tr:nth-child(even) {
+            background-color: #e2e2e2; /* Jemne tmavší odtieň pre párne riadky */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Kotva na úplný začiatok stránky, slúži pre tlačidlo "Návrat hore" -->
+    <a id="vrch"></a>
+
+    <!-- HLAVIČKA A NAVIGÁCIA -->
+    <header>
+        <h1>Môj koníček - Automobily</h1>
+        
+        <!-- Navigačné menu s kotvami, ktoré odskakujú na jednotlivé sekcie tohto webu -->
+        <nav>
+            <a href="#domov">Domov</a> |
+            <a href="#o-mne">O mne</a> |
+            <a href="#galeria">Galéria</a> |
+            <a href="#cennik">Cenník</a> |
+            <a href="#video">Video a Zvuk</a> |
+            <a href="#kontakt">Kontakt</a>
+        </nav>
+    </header>
+
+    <!-- HLAVNÝ OBSAH STRÁNKY -->
+    <main>
+
+        <!-- 1. SEKCIA: DOMOV -->
+        <section id="domov">
+            <h2>Úvodná stránka</h2>
+            <p>Vítajte na mojom webe! Tento projekt je venovaný mojej veľkej záľube – automobilom.</p>
+        </section>
+
+        <!-- 2. SEKCIA: O MNE -->
+        <section id="o-mne">
+            <h2>O mne</h2>
+            <!-- Logické usporiadanie nadpisov: H3 je podnadpis pod nadpisom H2 -->
+            <h3>Adam Baľo</h3>
+            <p><span style="font-size: 28px; line-height: 0; vertical-align: middle;">&bull;</span> Volám sa Adam Baľo a mojím koníčkom su autá.</p>
+            <p>•Baví ma pozerať videá o autách a rád sa priučím niečo nové.</p>
+            <p>•Veľmi rád čítam články o autách.</p>
+            <p>•Baví ma pozerať, akú motorizáciu majú dané autá.</p>
+            <p>•Veľmi ma baví, ako jednotlivé súčiastky fungujú v aute.</p>
+            <p>•Obdivujem staré typy áut.</p>
+            <p>•Veľmi rád diskutujem o tom, aké typy áut sú dobré z hľadiska spoľahlivosti.</p>
+            <p>•Moje obľúbené autá sú Audi a Škoda.</p>
+            <p>•Treba si dávať <strong>pozor, aké autá si vyberáme.</strong></p>
+            <p><span style="font-size: 28px; line-height: 0; vertical-align: middle;">&bull;</span> •Mám rád autá</p>
+            <p>•Treba si overiť <u>autá pomocou car vertical</u></p>
+
+            <p> <strong>Škoda octavia 2.0 tdi dsg 103kw</strong> </p>               
+  
+        </section>
+
+        <!-- 3. SEKCIA: GALÉRIA -->
+        <section id="galeria">
+            <h2>Galéria</h2>
+            <p>Ukážka obľúbených fotografií áut:</p>
+            
+            <!-- Prvý obrázok (načítava sa z priečinka "obrazky") -->
+            <img src="obrazky/auto.jpg" alt="Obrázok prvého športového auta">
+            
+            <!-- Druhý obrázok -->
+            <img src="obrazky/auto2.jpg" alt="Obrázok druhého auta">
+
+            <!-- Tretí obrázok -->
+            <img src="obrazky/auto3.jpg" alt="Obrázok tretieho auta">
+
+            <!-- Štvrtý obrázok -->
+            <img src="obrazky/auto4.jpg" alt="Obrázok štvrtého auta">
+        </section>
+
+        <!-- 4. SEKCIA: CENNÍK -->
+        <section id="cennik">
+            <h2>Cenník</h2>
+            <p>Orientačný prehľad cien služieb:</p>
+            
+            <!-- Tabuľka s farebnou hlavičkou a pruhovanými riadkami -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Služba</th>
+                        <th>Popis</th>
+                        <th>Cena</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Výmena oleja</td>
+                        <td>Kompletná výmena motorového oleja a filtra</td>
+                        <td>50 €</td>
+                    </tr>
+                    <tr>
+                        <td>Diagnostika</td>
+                        <td>Elektronická kontrola chýb motora cez diagnostiku</td>
+                        <td>30 €</td>
+                    </tr>
+                    <tr>
+                        <td>Prezutie pneumatík</td>
+                        <td>Kompletná sada 4 kolies vrátane vyváženia</td>
+                        <td>540 €</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- 5. SEKCIA: VIDEO A ZVUK -->
+        <section id="video">
+            <h2>Video a Zvuk</h2>
+            
+            <!-- Zvuková ukážka (načítava sa z priečinka "zvuk" so súborom "zvuk-motora.mp3") -->
+            <h3>Zvuková ukážka</h3>
+            <p>Vypočujte si reálny zvuk motora:</p>
+            <audio controls>
+                <source src="zvuk/zvuk-motora.mp3" type="audio/mpeg">
+                Váš prehliadač nepodporuje prehrávanie zvuku.
+            </audio>
+
+            <!-- Video ukážka (načítava sa z priečinka "video" so súborom "video.mp4") -->
+            <h3>Video</h3>
+            <p>Sledujte krátke video o autách:</p>
+            <video width="320" height="240" controls>
+                <source src="video/video.mp4" type="video/mp4">
+                Váš prehliadač nepodporuje prehrávanie videa.
+            </video>
+        </section>
+
+        <!-- 6. SEKCIA: KONTAKT -->
+        <section id="kontakt">
+            <h2>Kontakt</h2>
+            <p><strong>Meno:</strong> Adam Baľo</p>
+            <!-- Telefónny odkaz, na mobile sa dá naň kliknúť a hneď volať -->
+            <p><strong>Telefónne číslo:</strong> <a href="tel:0901234567">0901 234 567</a></p>
+            <!-- E-mailový odkaz s tvojím zadaným mailom (žiadne "klikni tu", ale jasný text) -->
+            <p><strong>E-mail:</strong> <a href="mailto:Mojezaluby@gmail.com">Mojezáľuby@gmail.com</a></p>
+        </section>
+
+    </main>
+
+    <!-- PÄTIČKA STRÁNKY -->
+    <footer>
+        <hr>
+        <!-- Odkaz pomocou kotvy, ktorý skočí úplne hore na začiatok stránky (id="vrch") -->
+        <p><a href="#vrch">Návrat na začiatok stránky</a></p>
+    </footer>
+
+</body>
+</html>
